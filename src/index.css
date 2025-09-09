@@ -1,0 +1,185 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+/** 
+ * Classic desktop
+ */
+
+:root {
+  --color--black: #282725;
+}
+
+.classic_wrap_page {
+  width: calc(100vw - 32px);
+  height: calc(100vh - 32px);
+  color: var(--color--black);
+  cursor: default;
+  flex-direction: column;
+  padding: 16px;
+  font-family: Verdana, Geneva, sans-serif;
+  display: flex;
+  position: fixed;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+}
+
+.classic_wrap_page_bg {
+  z-index: -1;
+  background-color: #282725;
+  flex: 1;
+  position: absolute;
+  top: 0%;
+  bottom: 0%;
+  left: 0%;
+  right: 0%;
+}
+
+.classic_main-content {
+  height: 100%;
+  background-image: url("https://assets-global.website-files.com/5bac0565754dd6b3e278aeb2/5bac0565754dd6780a78af19_deckstop-background.svg");
+  background-position: 0 0;
+  background-repeat: repeat;
+  background-size: 2px 2px;
+  border-bottom-right-radius: 24px;
+  border-bottom-left-radius: 24px;
+  flex-direction: column;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  padding: 64px;
+  display: flex;
+  position: relative;
+}
+
+.classic_inner-content {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.classic_inner-content .window {
+  margin: 0;
+  box-shadow: 9px 10px 0px 1px rgba(0,0,0,0.76);
+  border: 2px solid var(--color--black);
+}
+
+.classic_inner-content .window-pane {
+  height: calc(90vh - 225px);
+
+}
+
+.classic_inner-content .window:after {
+    /*content: "";*/
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background: #282725cf;
+    z-index: -1;
+    top: 10px;
+    left: 10px;
+  }
+
+
+.app_bar ul[role="menu-bar"] {
+  border-bottom: 2px solid;
+  border-top-right-radius: 24px;
+  border-top-left-radius: 24px;
+  padding: 0 20px !important;
+}
+
+.desktop_shortcuts {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.desktop_shortcuts .shortcut {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.desktop_shortcuts .shortcut span {
+  background: #fff;
+  padding: 0 4px;
+ }
+
+.desktop_shortcuts .shortcut img {
+  width: 55px;
+ }
+
+ .shortcut.active {
+  filter: invert(100%);
+}
